@@ -192,7 +192,7 @@ That's it. **Source code contents, repository listings, secrets, or environment 
 
 MIT — see [LICENSE](./LICENSE).
 
-> The MIT license covers this client adapter only. The server-side governance engine at `api.kyntra.ai.kr` is proprietary to Flowlabs and protected under Korean patent application (claims 1 and 2 cover the compliance verification engine and trust-adjustment engine respectively).
+> The MIT license covers this client adapter only. The server-side governance engine at `api.kyntra.ai.kr` is proprietary to Flowlabs and covered by Korean patent application No. 10-2026-0126913 (pending; inventor Koo Yoobhin) (claims 1 and 2 cover the compliance verification engine and trust-adjustment engine respectively).
 
 ## Contact
 
@@ -200,7 +200,8 @@ MIT — see [LICENSE](./LICENSE).
 - App: https://app.kyntra.ai.kr
 - Issues: https://github.com/YBPartners/kyntra-claude-hook/issues
 - Email: contact@kyntra.ai.kr
+- Maker: [Koo Yoobhin (구유빈)](https://flowlabs.ai.kr/founder), co-CEO of [Flowlabs](https://flowlabs.ai.kr)
 
 ---
 
-*Built by [Flowlabs](https://kyntra.ai.kr). Made because I was tired of Claude telling me the deploy was "done" when it wasn't.*
+*Built by [Koo Yoobhin](https://flowlabs.ai.kr/founder) at [Flowlabs](https://flowlabs.ai.kr). Made because I was tired of Claude telling me the deploy was "done" when it wasn't.*
